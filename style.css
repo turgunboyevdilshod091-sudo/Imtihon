@@ -1,0 +1,82 @@
+h1{
+    background-color: rgb(135, 221, 248);
+    border-radius: 10px;
+    border: 4px red solid;
+    text-align: center;
+}
+i{
+    color: red;
+}
+h3{
+    color: rgb(3, 133, 3);
+}
+h2{
+    background-color: yellow;
+    color: rgb(7, 121, 7);
+    text-align: center;
+    border-radius: 2px;
+}
+div{
+    width: auto;
+    text-align: center;
+}
+img{
+    width: 600px;
+    height: 400px;
+}
+.video{
+    text-align: center;
+    width: auto;
+}
+input{
+    width: 800px;
+}
+p{
+    color: rgb(19, 137, 19);
+}
+button{
+    background-color: rgb(109, 109, 246);
+    color: white;
+    width: 300px;
+    height: 30px;
+}
+table,
+tr,
+td,
+thead,
+tbody,
+th{
+    border: 1px solid ; 
+    border-collapse: collapse;
+    width: 800px;
+    height: auto;
+}
+label{
+    color: rgb(2, 10, 2);
+    text-align: left;
+}
+.green{
+    background-color: green ;
+    color: white;
+}
+.red{
+    background-color: red;
+    color: white;
+}
+th{
+    background-color: blue;
+    color: white;
+}
+td{
+    background-color: black;
+    color: white;
+}
+table{
+    text-align: center;
+}
+input{
+    width: 90px;
+}
+
+
+
